@@ -9,7 +9,7 @@
 ### 🌟 Overview
 Welcome to the **Simple Parallax Scrolling Effect** project! This project demonstrates a beautiful, cinematic nighttime scene where various layers (moon, mountains, road, and text) move at different speeds as the user scrolls. It creates an immersive 3D feeling using pure CSS and Vanilla JavaScript.
 
-[📺 Watch Live Demo](https://github.io)
+[📺 Watch Live Demo](https://juniordevelopper.github.io/Simple-Parallax-Scrolling-Effect/)
 
 ---
 
